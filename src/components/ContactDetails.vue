@@ -14,7 +14,7 @@
   <script>
   export default {
     props: {
-      id: { type: String, required: true } // id del contacto que llega desde la ruta
+      id: { type: String, required: true }  
     },
     data() {
       return {
@@ -22,7 +22,7 @@
       };
     },
     mounted() {
-      // Obtener contactos desde localStorage
+    
       const contacts = JSON.parse(localStorage.getItem('contacts') || '[]');
       this.contact = contacts.find(c => c.id === this.id);
   

@@ -1,4 +1,3 @@
-<!-- src/views/AddContactView.vue -->
 <template>
     <div>
       <h2>Add Contact</h2>

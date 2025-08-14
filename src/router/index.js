@@ -7,7 +7,7 @@ import EditContactView from '../views/EditContactView.vue';
 const routes = [
   {
     path: '/',
-    redirect: '/contacts' // ruta por defecto
+    redirect: '/contacts' 
   },
   {
     path: '/contacts',
@@ -33,7 +33,7 @@ const routes = [
   },
   {
     path: '/:pathMatch(.*)*',
-    redirect: '/contacts' // redirige cualquier ruta no encontrada
+    redirect: '/contacts' 
   }
 ];
 

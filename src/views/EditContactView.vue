@@ -1,7 +1,6 @@
 <template>
     <div v-if="contact">
       <h2>Edit Contact</h2>
-      <!-- Usamos ContactForm pasando el contacto y la función updateContact -->
       <ContactForm :initial="contact" :onSave="updateContact" />
       <router-link to="/"><button>Back</button></router-link>
     </div>

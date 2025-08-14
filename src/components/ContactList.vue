@@ -2,13 +2,10 @@
     <div>
       <h2>Contact List</h2>
   
-      <!-- Input para filtrar -->
       <input v-model="search" placeholder="Buscar por nombre o apellido" />
   
-      <!-- Botón para agregar nuevo contacto -->
     
   
-      <!-- Lista filtrada y ordenada -->
       <ul>
         <li v-for="contact in filteredContacts" :key="contact.id">
           <router-link :to="`/contact/${contact.id}`">
@@ -29,7 +26,6 @@
       };
     },
     mounted() {
-      // Cargamos contactos y los ordenamos por apellido
       this.contacts = JSON.parse(localStorage.getItem('contacts') || '[]')
         .sort((a, b) => a.lastName.localeCompare(b.lastName));
     },
